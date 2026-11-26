@@ -1,0 +1,11 @@
+# Scratch and local-run leftovers for this single-line comment entry.
+# Nothing the grader needs lives in these paths; keep the repo to the
+# program, the readme, and the license only.
+__pycache__/
+*.py[cod]
+output/
+entry.txt
+*.tar.gz
+usage.jsonl
+.DS_Store
+*.log
